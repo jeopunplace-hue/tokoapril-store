@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digiappie Store</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff5fa;
+  color: #493344;
+}
+header {
+  background: #f8c8dc;
+  text-align: center;
+  padding: 35px 15px;
+}
+header h1 { margin: 0; font-size: 30px; }
+header p { margin-bottom: 0; }
+.container {
+  max-width: 850px;
+  margin: auto;
+  padding: 22px;
+}
+.products {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+.product {
+  background: white;
+  padding: 20px 12px;
+  text-align: center;
+  border-radius: 16px;
+  box-shadow: 0 3px 12px #eacbd8;
+}
+.product h3 { margin: 8px 0; }
+.product p { color: #a34f79; }
+a.order {
+  display: inline-block;
+  background: #e878a7;
+  color: white;
+  padding: 11px 16px;
+  border-radius: 20px;
+  text-decoration: none;
+}
+footer {
+  text-align: center;
+  padding: 25px;
+}
+@media(max-width: 400px) {
+  .products { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>♡ DIGIAPPIE ♡</h1>
+  <p>Your Favorite Digital Store</p>
+  <p>Premium Apps • Best Price</p>
+</header>
+
+<div class="container">
+  <h2>Our Products</h2>
+  <div class="products">
+    <div class="product">
+      <h3>🎨 Canva Premium</h3>
+      <p>Mulai Rp5.000</p>
+      <a class="order" href="https://wa.me/6285111367423">Order</a>
+    </div>
+    <div class="product">
+      <h3>🎬 CapCut Pro</h3>
+      <p>Mulai Rp10.000</p>
+      <a class="order" href="https://wa.me/6285111367423">Order</a>
+    </div>
+    <div class="product">
+      <h3>🍿 Netflix</h3>
+      <p>Hubungi admin</p>
+      <a class="order" href="https://wa.me/6285111367423">Order</a>
+    </div>
+    <div class="product">
+      <h3>✨ Digital Apps</h3>
+      <p>Hubungi admin</p>
+      <a class="order" href="https://wa.me/6285111367423">Order</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 Digiappie Store</p>
+  <p>Thank you for shopping with us ♡</p>
+</footer>
+</body>
+</html>
